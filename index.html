@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seesala Sravani | Full Stack Developer</title>
+  <meta name="description" content="Professional portfolio of Seesala Sravani, Full Stack Developer">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Theme Toggle -->
+  <div class="theme-toggle">
+    <input type="checkbox" id="toggle" class="toggle-input">
+    <label for="toggle" class="toggle-label">
+      <i class="fas fa-moon"></i>
+      <i class="fas fa-sun"></i>
+    </label>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">SS</a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+          <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+          <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+          <li class="nav__item"><a href="#experience" class="nav__link">Experience</a></li>
+          <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+
+        <div class="nav__close" id="nav-close">
+          <i class="fas fa-times"></i>
+        </div>
+      </div>
+
+      <div class="nav__toggle" id="nav-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section class="home section" id="home">
+      <div class="home__container container grid">
+        <div class="home__content">
+          <span class="home__subtitle">Hello, I'm</span>
+          <h1 class="home__title">Seesala Sravani</h1>
+          <h2 class="home__profession">Full Stack Developer</h2>
+          <p class="home__description">
+            Passionate Full Stack Developer specializing in building responsive,
+            scalable, and user-friendly web applications.
+          </p>
+
+          <div class="home__buttons">
+            <a href="#projects" class="button button--primary">View Projects</a>
+            <a href="#contact" class="button button--ghost">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="home__image">
+          <div class="home__blob">
+            <img src="assets/profile.jpg"
+                 alt="Seesala Sravani portrait"
+                 class="home__img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+      <div class="about__container container grid">
+
+        <div class="about__content">
+          <h2 class="section__title">About <span>Me</span></h2>
+
+          <p class="about__description">
+            I am actively seeking an entry-level Full Stack Developer role
+            where I can apply my skills in HTML, CSS, JavaScript, and backend
+            technologies to build scalable web applications. As a motivated fresher,
+            I am eager to learn, contribute to real-world projects, and grow within
+            a dynamic development team.
+          </p>
+
+          <div class="about__info">
+            <div class="about__info-item">
+              <span class="about__info-title">10+</span>
+              <span class="about__info-name">Projects<br>Completed</span>
+            </div>
+
+            <div class="about__info-item">
+              <span class="about__info-title">5+</span>
+              <span class="about__info-name">Technologies<br>Mastered</span>
+            </div>
+
+            <div class="about__info-item">
+              <span class="about__info-title">100%</span>
+              <span class="about__info-name">Commitment<br>& Dedication</span>
+            </div>
+          </div>
+
+          <a href="assets/CV-seesala-sravani.pdf" id="download-cv" class="button button--primary" download="CV-seesala-sravani.pdf">Download CV</a>
+          <a href="assets/CV-seesala-sravani.pdf" id="view-cv" class="button button--ghost" target="_blank" rel="noopener noreferrer">View CV</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="skills__container container">
+        <h2 class="section__title">My <span>Skills</span></h2>
+        <div class="skills__content">
+          <div class="skills__group">
+            <h3 class="skills__category">Frontend</h3>
+            <div class="skills__list">
+              <div class="skills__item">
+                <div class="skills__header">
+                  <span class="skills__name">HTML</span>
+                  <span class="skills__percentage">95%</span>
+                </div>
+                <div class="skills__bar">
+                  <div class="skills__progress" data-width="95"></div>
+                </div>
+              </div>
+              <div class="skills__item">
+                <div class="skills__header">
+                  <span class="skills__name">CSS</span>
+                  <span class="skills__percentage">90%</span>
+                </div>
+                <div class="skills__bar">
+                  <div class="skills__progress" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skills__item">
+                <div class="skills__header">
+                  <span class="skills__name">JavaScript</span>
+                  <span class="skills__percentage">85%</span>
+                </div>
+                <div class="skills__bar">
+                  <div class="skills__progress" data-width="85"></div>
+                </div>
+              </div>
+              <div class="skills__item">
+                <div class="skills__header">
+                  <span class="skills__name">React</span>
+                  <span class="skills__percentage">80%</span>
+                </div>
+                <div class="skills__bar">
+                  <div class="skills__progress" data-width="80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills__group">
+            <h3 class="skills__category">Backend</h3>
+            <div class="skills__list">
+              <div class="skills__item">
+                <div class="skills__header">
+                  <span class="skills__name">Node.js</span>
+                  <span class="skills__percentage">85%</span>
+                </div>
+                <div class="skills__bar">
+                  <div class="skills__progress" data-width="85"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills__group">
+            <h3 class="skills__category">Database</h3>
+            <div class="skills__list">
+              <div class="skills__item">
+                <div class="skills__header">
+                  <span class="skills__name">MySQL</span>
+                  <span class="skills__percentage">80%</span>
+                </div>
+                <div class="skills__bar">
+                  <div class="skills__progress" data-width="80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills__group">
+            <h3 class="skills__category">Tools & Soft Skills</h3>
+            <div class="skills__list">
+              <div class="skills__item">
+                <div class="skills__header">
+                  <span class="skills__name">Git</span>
+                  <span class="skills__percentage">90%</span>
+                </div>
+                <div class="skills__bar">
+                  <div class="skills__progress" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skills__item">
+                <div class="skills__header">
+                  <span class="skills__name">Problem Solving</span>
+                  <span class="skills__percentage">85%</span>
+                </div>
+                <div class="skills__bar">
+                  <div class="skills__progress" data-width="85"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="projects__container container">
+        <h2 class="section__title">My <span>Projects</span></h2>
+        <div class="projects__content grid">
+          <article class="projects__card">
+            <div class="projects__image">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;auto=format&amp;fit=crop&amp;w=1470&amp;q=80" alt="E-commerce Dashboard" class="projects__img">
+              <a href="#" class="projects__button button button--small">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+            <div class="projects__data">
+              <h3 class="projects__title">E-commerce Dashboard</h3>
+              <p class="projects__description">Complete admin dashboard for e-commerce with analytics, product management, and order tracking.</p>
+              <div class="projects__stack">
+                <span class="projects__stack-item">React</span>
+                <span class="projects__stack-item">Node.js</span>
+                <span class="projects__stack-item">MongoDB</span>
+              </div>
+              <div class="projects__buttons">
+                <a href="#" class="projects__link">
+                  <i class="fab fa-github"></i> View Code
+                </a>
+                <a href="#" class="projects__link">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projects__card">
+            <div class="projects__image">
+              <img src="https://images.unsplash.com/photo-1555421689-3f034debb7a6?ixlib=rb-4.0.3&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;auto=format&amp;fit=crop&amp;w=1470&amp;q=80" alt="Task Management App" class="projects__img">
+              <a href="#" class="projects__button button button--small">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+            <div class="projects__data">
+              <h3 class="projects__title">Task Management App</h3>
+              <p class="projects__description">Productivity application for managing tasks with drag-and-drop functionality and team collaboration.</p>
+              <div class="projects__stack">
+                <span class="projects__stack-item">Vue.js</span>
+                <span class="projects__stack-item">Firebase</span>
+                <span class="projects__stack-item">Tailwind</span>
+              </div>
+              <div class="projects__buttons">
+                <a href="#" class="projects__link">
+                  <i class="fab fa-github"></i> View Code
+                </a>
+                <a href="#" class="projects__link">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projects__card">
+            <div class="projects__image">
+              <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;auto=format&amp;fit=crop&amp;w=1470&amp;q=80" alt="Social Media Platform" class="projects__img">
+              <a href="#" class="projects__button button button--small">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+            <div class="projects__data">
+              <h3 class="projects__title">Social Media Platform</h3>
+              <p class="projects__description">Full-featured social network with user profiles, posts, comments, and real-time notifications.</p>
+              <div class="projects__stack">
+                <span class="projects__stack-item">React</span>
+                <span class="projects__stack-item">GraphQL</span>
+                <span class="projects__stack-item">MongoDB</span>
+              </div>
+              <div class="projects__buttons">
+                <a href="#" class="projects__link">
+                  <i class="fab fa-github"></i> View Code
+                </a>
+                <a href="#" class="projects__link">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projects__card">
+            <div class="projects__image">
+              <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?ixlib=rb-4.0.3&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;auto=format&amp;fit=crop&amp;w=1470&amp;q=80" alt="Weather Application" class="projects__img">
+              <a href="#" class="projects__button button button--small">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+            <div class="projects__data">
+              <h3 class="projects__title">Weather Application</h3>
+              <p class="projects__description">Real-time weather forecasting app with location detection and 5-day forecast visualization.</p>
+              <div class="projects__stack">
+                <span class="projects__stack-item">JavaScript</span>
+                <span class="projects__stack-item">API</span>
+                <span class="projects__stack-item">CSS3</span>
+              </div>
+              <div class="projects__buttons">
+                <a href="#" class="projects__link">
+                  <i class="fab fa-github"></i> View Code
+                </a>
+                <a href="#" class="projects__link">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- added example projects -->
+          <article class="projects__card">
+            <div class="projects__image">
+              <img src="https://images.unsplash.com/photo-1526378721968-18e72b1d3c7a?auto=format&fit=crop&w=1470&q=80" alt="Personal Portfolio" class="projects__img">
+              <a href="https://github.com/seesalasravani/portfolio" target="_blank" class="projects__button button button--small" rel="noopener noreferrer">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+            <div class="projects__data">
+              <h3 class="projects__title">Personal Portfolio</h3>
+              <p class="projects__description">A responsive, accessible portfolio built with semantic HTML, modern CSS and vanilla JavaScript.</p>
+              <div class="projects__stack">
+                <span class="projects__stack-item">HTML</span>
+                <span class="projects__stack-item">CSS</span>
+                <span class="projects__stack-item">JavaScript</span>
+              </div>
+              <div class="projects__buttons">
+                <a href="https://github.com/seesalasravani/portfolio" target="_blank" class="projects__link" rel="noopener noreferrer">
+                  <i class="fab fa-github"></i> View Code
+                </a>
+                <a href="#" class="projects__link">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projects__card">
+            <div class="projects__image">
+              <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1470&q=80" alt="Realtime Chat App" class="projects__img">
+              <a href="https://github.com/seesalasravani/chat-app" target="_blank" class="projects__button button button--small" rel="noopener noreferrer">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+            <div class="projects__data">
+              <h3 class="projects__title">Realtime Chat App</h3>
+              <p class="projects__description">Real-time messaging app with rooms, typing indicators and WebSocket-based updates.</p>
+              <div class="projects__stack">
+                <span class="projects__stack-item">React</span>
+                <span class="projects__stack-item">Node.js</span>
+                <span class="projects__stack-item">Socket.io</span>
+              </div>
+              <div class="projects__buttons">
+                <a href="https://github.com/seesalasravani/chat-app" target="_blank" class="projects__link" rel="noopener noreferrer">
+                  <i class="fab fa-github"></i> View Code
+                </a>
+                <a href="#" class="projects__link">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projects__card">
+            <div class="projects__image">
+              <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1470&q=80" alt="Expense Tracker" class="projects__img">
+              <a href="https://github.com/seesalasravani/expense-tracker" target="_blank" class="projects__button button button--small" rel="noopener noreferrer">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+            <div class="projects__data">
+              <h3 class="projects__title">Expense Tracker</h3>
+              <p class="projects__description">Cross-device expense tracker with CRUD operations and cloud sync using Firebase.</p>
+              <div class="projects__stack">
+                <span class="projects__stack-item">Vue.js</span>
+                <span class="projects__stack-item">Firebase</span>
+                <span class="projects__stack-item">CSS3</span>
+              </div>
+              <div class="projects__buttons">
+                <a href="https://github.com/seesalasravani/expense-tracker" target="_blank" class="projects__link" rel="noopener noreferrer">
+                  <i class="fab fa-github"></i> View Code
+                </a>
+                <a href="#" class="projects__link">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience section" id="experience">
+      <div class="experience__container container">
+        <h2 class="section__title">Work <span>Experience</span></h2>
+        <div class="experience__content">
+          <div class="experience__timeline">
+            <div class="experience__item">
+              <div class="experience__header">
+                <h3 class="experience__title">Full Stack Trainee</h3>
+                <span class="experience__company">10000 Coders</span>
+                <span class="experience__year">2024 - 2025</span>
+              </div>
+              <div class="experience__description">
+                <ul class="experience__list">
+                  <li class="experience__list-item">Learned full-stack development with hands-on projects using modern technologies</li>
+                  <li class="experience__list-item">Built responsive web applications with React, Node.js, and MongoDB</li>
+                  <li class="experience__list-item">Practiced problem-solving and debugging techniques</li>
+                  <li class="experience__list-item">Collaborated with peers on team projects and code reviews</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact__container container grid">
+        <div class="contact__content">
+          <h2 class="section__title">Contact <span>Me</span></h2>
+          <p class="contact__description">Have a project in mind or want to discuss potential opportunities? 
+            Feel free to reach out - I'd love to hear from you!
+          </p>
+          <div class="contact__info">
+            <div class="contact__card">
+              <i class="fas fa-envelope contact__card-icon"></i>
+              <h3 class="contact__card-title">Email</h3>
+              <span class="contact__card-data">sravaniseesala30@gmail.com</span>
+              <a href="mailto:sravaniseesala30@gmail.com" class="contact__button">
+                Write me <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+
+            <div class="contact__card">
+              <i class="fas fa-phone contact__card-icon"></i>
+              <h3 class="contact__card-title">Phone</h3>
+              <span class="contact__card-data">+91 6302931864</span>
+              <a href="tel:+916302931864" class="contact__button">
+                Call me <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+
+            <div class="contact__card">
+              <i class="fab fa-linkedin contact__card-icon"></i>
+              <h3 class="contact__card-title">LinkedIn</h3>
+              <span class="contact__card-data">linkedin.com/in/sravani-seesala</span>
+              <a href="https://www.linkedin.com/in/sravani-seesala-047a3a3a6" target="_blank" class="contact__button" rel="noopener noreferrer">
+                Connect <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+
+            <div class="contact__card">
+              <i class="fab fa-github contact__card-icon"></i>
+              <h3 class="contact__card-title">GitHub</h3>
+              <span class="contact__card-data">github.com/seesalasravani</span>
+              <a href="https://github.com/seesalasravani" target="_blank" class="contact__button" rel="noopener noreferrer">
+                View Profile <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact__form">
+          <form action="#" class="form" id="contact-form">
+            <div class="form__group">
+              <div class="form__input-group">
+                <input type="text" name="name" placeholder=" " class="form__input" id="name" required>
+                <label for="name" class="form__label">Full Name</label>
+              </div>
+              <span class="form__error"></span>
+            </div>
+
+            <div class="form__group">
+              <div class="form__input-group">
+                <input type="email" name="email" placeholder=" " class="form__input" id="email" required>
+                <label for="email" class="form__label">Email Address</label>
+              </div>
+              <span class="form__error"></span>
+            </div>
+
+            <div class="form__group">
+              <div class="form__input-group">
+                <textarea name="message" placeholder=" " class="form__input form__textarea" id="message" required></textarea>
+                <label for="message" class="form__label">Your Message</label>
+              </div>
+              <span class="form__error"></span>
+            </div>
+
+            <button type="submit" class="button button--primary form__button">Send Message</button>
+            <div class="form__success" id="form-success">
+              <i class="fas fa-check-circle"></i>
+              <p>Your message has been sent successfully!</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__container container">
+        <div class="footer__content">
+          <a href="#" class="footer__logo">SS</a>
+          <p class="footer__description">Full Stack Developer creating digital experiences that matter.</p>
+          <div class="footer__social">
+            <a href="https://github.com/seesalasravani" class="footer__social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+            <a href="#" class="footer__social-link"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="footer__social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="footer__social-link"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="footer__links">
+          <h3 class="footer__title">Quick Links</h3>
+          <ul class="footer__list">
+            <li class="footer__item"><a href="#home" class="footer__link">Home</a></li>
+            <li class="footer__item"><a href="#about" class="footer__link">About</a></li>
+            <li class="footer__item"><a href="#skills" class="footer__link">Skills</a></li>
+            <li class="footer__item"><a href="#projects" class="footer__link">Projects</a></li>
+            <li class="footer__item"><a href="#experience" class="footer__link">Experience</a></li>
+            <li class="footer__item"><a href="#contact" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__copyright">
+          <p>&copy; <span id="year">2023</span> Seesala Sravani. All rights reserved.</p>
+        </div>
+      </div>
+
+      <a href="#" class="scrollup" id="scroll-up"><i class="fas fa-arrow-up"></i></a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__container container">
+      <p>&copy; <span id="year"></span> Seesala Sravani. All rights reserved.</p>
+    </div>
+
+    <a href="#" class="scrollup" id="scroll-up">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
